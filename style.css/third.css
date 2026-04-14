@@ -1,0 +1,40 @@
+body {
+    background-image: url(omaaaar.jpeg);
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 60px;
+    color: black;
+    margin-top: 200px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    margin: 40px;
+    font-size: 36px;
+}
+
+input {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    text-align: center;
+    width: 250px;
+    font-size: 25px;
+    margin-left: 630px;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: 630px;
+    background: #2c3e50;
+    color: white;
+}

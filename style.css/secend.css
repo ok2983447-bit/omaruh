@@ -1,0 +1,61 @@
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+body {
+    background-image: url(omaaaar.jpeg);
+}
+
+h1 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 60px;
+    color: black;
+    font-size: 60px;
+
+
+
+}
+
+table {
+
+    width: 100%;
+    height: 200px;
+    table-layout: auto;
+    position: relative;
+    margin-top: 20px;
+    border: none;
+    color: black;
+}
+
+table,
+th,
+td {
+    margin-top: 100px;
+    border: 3px solid black;
+    font-size: larger;
+
+}
+
+tr:hover {
+    background: rgb(29, 148, 222)
+}
+
+hr {
+    border: 2px solid black;
+    margin: 50px;
+
+}
+
+p {
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: black;
+    margin-top: 150px;
+    font-size: 30px;
+}
